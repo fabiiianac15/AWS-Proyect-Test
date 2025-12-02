@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Página sencilla — Demo</title>
+		<meta name="description" content="Página demo con CSS separado y JS en carpeta.">
+		<link rel="stylesheet" href="CSS/styles.css">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<header>
+			<nav class="nav container">
+				<div class="brand">
+					<div class="logo">
+						<img src="https://mi-pequeno-gran-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Image+2025-10-13+at+12.53.40+PM.jpeg" alt="logo" style="width:100%;height:100%;object-fit:cover;">
+					</div>
+					<h1>Mi Sitio</h1>
+				</div>
+
+				<div class="navlinks">
+					<a href="#features">Características</a>
+					<a href="#gallery">Galería</a>
+					<a href="#contact">Contacto</a>
+				</div>
+
+				<button class="menu-btn" aria-label="menu">☰</button>
+			</nav>
+		</header>
+
+		<main class="container">
+			<section class="hero">
+				<div class="lead">
+					<h2 class="reveal">Diseño limpio y funcional para tu proyecto</h2>
+					<p class="reveal">Una página simple, responsive y con microinteracciones para mostrar tu contenido y la imagen que ya tienes en la carpeta <code>img/</code>.</p>
+					<div class="cta reveal">
+						<a class="btn" href="#gallery">Ver galería</a>
+						<a class="btn secondary" href="#contact">Contáctame</a>
+					</div>
+					<div class="features reveal" id="features">
+						<article class="feature">
+							<h3>Responsive</h3>
+							<p>Se adapta a móviles y pantallas grandes sin esfuerzo.</p>
+						</article>
+						<article class="feature">
+							<h3>Rápida</h3>
+							<p>CSS ligero y pocas dependencias externas.</p>
+						</article>
+						<article class="feature">
+							<h3>Interactiva</h3>
+							<p>Pequeñas animaciones y modal de imagen para mejor experiencia.</p>
+						</article>
+					</div>
+				</div>
+
+				<div class="card hero-image reveal">
+					<img src="https://mi-pequeno-gran-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Image+2025-10-13+at+12.53.40+PM.jpeg" alt="Imagen principal">
+				</div>
+			</section>
+
+			<section id="gallery" class="reveal">
+				<h2 style="margin-top:2rem">Galería</h2>
+				<p style="color:var(--muted)">Haz click en una imagen para verla en tamaño grande.</p>
+				<div class="gallery">
+					<img src="https://mi-pequeno-gran-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Image+2025-10-13+at+12.53.40+PM.jpeg" alt="foto-1">
+					<img src="https://mi-pequeno-gran-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Image+2025-10-13+at+12.53.40+PM.jpeg" alt="foto-2">
+					<img src="https://mi-pequeno-gran-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Image+2025-10-13+at+12.53.40+PM.jpeg" alt="foto-3">
+				</div>
+			</section>
+
+			<section id="contact" class="reveal" style="margin-top:2rem">
+				<h2>Contacto</h2>
+				<p style="color:var(--muted)">Formulario de ejemplo (no envía datos).</p>
+				<div class="card" style="margin-top:1rem">
+					<form onsubmit="return false" style="display:grid;gap:0.6rem">
+						<input placeholder="Tu nombre" style="padding:.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+						<input placeholder="Tu email" style="padding:.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+						<textarea placeholder="Mensaje" rows="4" style="padding:.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+						<div style="display:flex;gap:.5rem">
+							<button class="btn">Enviar</button>
+							<button class="btn secondary">Limpiar</button>
+						</div>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<small>&copy; 2025 — Página demo. Imagen usada desde <code>img/</code>.</small>
+			</div>
+		</footer>
+
+		<!-- Modal -->
+		<div class="modal" role="dialog" aria-modal="true">
+			<div class="modal-card">
+				<button style="position:absolute;right:18px;top:18px;background:transparent;border:0;color:white;font-size:1.6rem;padding:.4rem;cursor:pointer">✕</button>
+				<img src="" alt="preview">
+			</div>
+		</div>
+
+		<script src="JS/scripts.js"></script>
+	</body>
+</html>
